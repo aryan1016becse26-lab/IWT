@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Pseudo-Classes and Elements</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            text-align: center;
+            padding: 40px;
+        }
+
+        h1 {
+            color: #173b70;
+        }
+
+        /* Pseudo-element: before */
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* Pseudo-element: after */
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        .card {
+            background-color: white;
+            padding: 25px;
+            margin: 20px auto;
+            max-width: 400px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px #cccccc;
+        }
+
+        /* Pseudo-class: hover */
+        button:hover {
+            background-color: #173b70;
+            color: white;
+            cursor: pointer;
+        }
+
+        button {
+            padding: 12px 20px;
+            border: 2px solid #173b70;
+            border-radius: 6px;
+            background-color: white;
+            color: #173b70;
+            font-size: 16px;
+        }
+
+        /* Pseudo-class: focus */
+        input:focus {
+            outline: 2px solid #2878d0;
+            background-color: #eef6ff;
+        }
+
+        /* Pseudo-element: first letter */
+        p::first-letter {
+            color: #e67e22;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        /* Pseudo-element: selection */
+        p::selection {
+            background-color: yellow;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to CSS</h1>
+
+    <div class="card">
+        <p>
+            This webpage demonstrates CSS pseudo-classes
+            and pseudo-elements.
+        </p>
+
+        <input type="text" placeholder="Enter your name">
+        <br><br>
+
+        <button>Hover Over Me</button>
+    </div>
+
+</body>
+</html>
