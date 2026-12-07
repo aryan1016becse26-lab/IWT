@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+
+    <style>
+        /* Element selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Class selector */
+        .profile {
+            max-width: 500px;
+            margin: auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 12px;
+        }
+
+        /* ID selector */
+        #student-name {
+            color: navy;
+            text-align: center;
+        }
+
+        /* Attribute selector */
+        input[type="email"] {
+            border: 2px solid steelblue;
+            padding: 8px;
+        }
+
+        /* Combined selector */
+        .profile p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* Specificity demonstration */
+        p {
+            color: gray;
+        }
+
+        .highlight {
+            color: green;
+        }
+
+        #special {
+            color: crimson;
+        }
+
+        /* Inheritance demonstration */
+        .profile {
+            color: darkslategray;
+        }
+
+        .profile li {
+            margin: 8px 0;
+        }
+
+        button {
+            background-color: navy;
+            color: white;
+            padding: 10px 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="profile">
+        <h1 id="student-name">Aryan Goyal</h1>
+
+        <p><strong>Student ID:</strong> 2610991016</p>
+        <p><strong>Course:</strong> B.Tech CSE</p>
+        <p><strong>Year:</strong> First Year</p>
+
+        <h2>Contact Details</h2>
+        <input type="email"
+               value="aryan1016.becse26@chitkara.edu"
+               aria-label="Student email">
+
+        <h2>Skills</h2>
+        <ul>
+            <li>C Programming</li>
+            <li>HTML</li>
+            <li>CSS</li>
+        </ul>
+
+        <h2>CSS Specificity</h2>
+        <p>This paragraph uses the element selector.</p>
+        <p class="highlight">
+            This paragraph uses the class selector.
+        </p>
+        <p id="special" class="highlight">
+            This paragraph uses the ID selector.
+        </p>
+
+        <button type="button">View Profile</button>
+    </div>
+</body>
+</html>
