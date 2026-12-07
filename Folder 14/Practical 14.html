@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            background: #e85d04;
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+        }
+
+        header p {
+            margin-top: 8px;
+        }
+
+        .menu {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            gap: 20px;
+        }
+
+        .food-item {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            flex: 1 1 220px;
+            max-width: 300px;
+            text-align: center;
+            box-shadow: 0 3px 8px #ccc;
+        }
+
+        .food-item .emoji {
+            font-size: 65px;
+            margin-bottom: 12px;
+        }
+
+        .food-item h2 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .food-item p {
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            color: #e85d04;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #555;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 12px;
+            }
+
+            .menu {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .food-item {
+                width: 100%;
+                max-width: 400px;
+                flex: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>🍽️ Delicious Food Menu</h1>
+        <p>Fresh food, great taste!</p>
+    </header>
+
+    <main class="menu">
+        <article class="food-item">
+            <div class="emoji">🍕</div>
+            <h2>Pizza</h2>
+            <p>Cheesy vegetable pizza</p>
+            <div class="price">₹199</div>
+        </article>
+
+        <article class="food-item">
+            <div class="emoji">🍔</div>
+            <h2>Burger</h2>
+            <p>Fresh and crispy burger</p>
+            <div class="price">₹99</div>
+        </article>
+
+        <article class="food-item">
+            <div class="emoji">🍝</div>
+            <h2>Pasta</h2>
+            <p>Creamy Italian pasta</p>
+            <div class="price">₹149</div>
+        </article>
+
+        <article class="food-item">
+            <div class="emoji">🥪</div>
+            <h2>Sandwich</h2>
+            <p>Grilled vegetable sandwich</p>
+            <div class="price">₹79</div>
+        </article>
+
+        <article class="food-item">
+            <div class="emoji">🍟</div>
+            <h2>French Fries</h2>
+            <p>Golden crispy potato fries</p>
+            <div class="price">₹69</div>
+        </article>
+
+        <article class="food-item">
+            <div class="emoji">🍰</div>
+            <h2>Cake</h2>
+            <p>Delicious chocolate cake</p>
+            <div class="price">₹119</div>
+        </article>
+    </main>
+
+    <footer>
+        <p>Thank you for visiting our food menu!</p>
+    </footer>
+</body>
+</html>
