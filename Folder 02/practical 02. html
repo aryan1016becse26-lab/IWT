@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Profile</title>
+</head>
+
+<body>
+
+    <!-- Personal Profile Webpage -->
+
+    <h1>My Personal Profile</h1>
+
+    <h2>About Me</h2>
+
+    <p>Hello! My name is Aryan. I am a student
+    interested in programming, web development,
+    and technology.</p>
+
+    <h2>My Education</h2>
+
+    <p>I am currently pursuing my studies and
+    learning various computer science subjects.</p>
+
+    <h2>My Hobbies</h2>
+
+    <p>My hobbies include <b>coding</b>,
+    <i>reading</i>, and <u>learning new technologies</u>.</p>
+
+    <h2>My Goals</h2>
+
+    <p>My goal is to become a skilled software
+    developer. I want to learn <strong>HTML5</strong>,
+    <em>CSS</em>, and programming languages.</p>
+
+    <h2>Contact Me</h2>
+
+    <p>Visit my favorite website:</p>
+
+    <a href="https://www.google.com" target="_blank">
+        Google
+    </a>
+
+    <p>Thank you for visiting my profile!</p>
+
+</body>
+</html>
+
+
+
